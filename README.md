@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I'm a Decision Scientist for the Client Data & Measurement (CD&M) team at Ibotta.
+
 <!--
 **sofiamartinez-ibotta/sofiamartinez-ibotta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
